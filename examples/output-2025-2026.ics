@@ -1,0 +1,279 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MBS Media Z//vacances-scolaires-france 1.0//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vacances scolaires France 2025-2026
+X-WR-CALDESC:Calendrier des vacances scolaires France - https://iniprof.fr/vacances-scolaires
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VEVENT
+UID:2025-2026-A-Vacances_de_la_Toussaint-2025-10-17@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20251017
+DTEND;VALUE=DATE:20251102
+SUMMARY:Vacances de la Toussaint (Zone A)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone A
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-B-Vacances_de_la_Toussaint-2025-10-17@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20251017
+DTEND;VALUE=DATE:20251102
+SUMMARY:Vacances de la Toussaint (Zone B)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone B
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-C-Vacances_de_la_Toussaint-2025-10-17@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20251017
+DTEND;VALUE=DATE:20251102
+SUMMARY:Vacances de la Toussaint (Zone C)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone C
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-Corse-Vacances_de_la_Toussaint-2025-10-17@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20251017
+DTEND;VALUE=DATE:20251102
+SUMMARY:Vacances de la Toussaint (Zone Corse)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone Corse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-A-Vacances_de_No_l-2025-12-19@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20251219
+DTEND;VALUE=DATE:20260104
+SUMMARY:Vacances de Noël (Zone A)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone A
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-B-Vacances_de_No_l-2025-12-19@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20251219
+DTEND;VALUE=DATE:20260104
+SUMMARY:Vacances de Noël (Zone B)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone B
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-C-Vacances_de_No_l-2025-12-19@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20251219
+DTEND;VALUE=DATE:20260104
+SUMMARY:Vacances de Noël (Zone C)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone C
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-Corse-Vacances_de_No_l-2025-12-19@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20251219
+DTEND;VALUE=DATE:20260104
+SUMMARY:Vacances de Noël (Zone Corse)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone Corse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-A-Vacances_d_Hiver-2026-02-06@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260206
+DTEND;VALUE=DATE:20260222
+SUMMARY:Vacances d'Hiver (Zone A)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone A
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-B-Vacances_d_Hiver-2026-02-13@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260301
+SUMMARY:Vacances d'Hiver (Zone B)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone B
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-Corse-Vacances_d_Hiver-2026-02-13@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260301
+SUMMARY:Vacances d'Hiver (Zone Corse)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone Corse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-C-Vacances_d_Hiver-2026-02-20@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260308
+SUMMARY:Vacances d'Hiver (Zone C)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone C
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-A-Vacances_de_Printemps-2026-04-03@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260419
+SUMMARY:Vacances de Printemps (Zone A)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone A
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-B-Vacances_de_Printemps-2026-04-10@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260426
+SUMMARY:Vacances de Printemps (Zone B)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone B
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-Corse-Vacances_de_Printemps-2026-04-10@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260426
+SUMMARY:Vacances de Printemps (Zone Corse)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone Corse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-C-Vacances_de_Printemps-2026-04-17@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260503
+SUMMARY:Vacances de Printemps (Zone C)
+DESCRIPTION:Vacances scolaires - - - 16 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone C
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-B-Pont_de_l_Ascension-2026-05-13@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260517
+SUMMARY:Pont de l'Ascension (Zone B)
+DESCRIPTION:Vacances scolaires - - - 4 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone B
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-C-Pont_de_l_Ascension-2026-05-13@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260517
+SUMMARY:Pont de l'Ascension (Zone C)
+DESCRIPTION:Vacances scolaires - - - 4 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone C
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-A-Pont_de_l_Ascension-2026-05-13@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260517
+SUMMARY:Pont de l'Ascension (Zone A)
+DESCRIPTION:Vacances scolaires - - - 4 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone A
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-Corse-Pont_de_l_Ascension-2026-05-14@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260514
+SUMMARY:Pont de l'Ascension (Zone Corse)
+DESCRIPTION:Vacances scolaires - - - 0 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone Corse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-A-Vacances_d__t_-2026-07-03@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260831
+SUMMARY:Vacances d'Été (Zone A)
+DESCRIPTION:Vacances scolaires - Élèves - 59 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone A
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-A-Vacances_d__t_-2026-07-03@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260830
+SUMMARY:Vacances d'Été (Zone A)
+DESCRIPTION:Vacances scolaires - Enseignants - 58 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone A
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-B-Vacances_d__t_-2026-07-03@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260831
+SUMMARY:Vacances d'Été (Zone B)
+DESCRIPTION:Vacances scolaires - Élèves - 59 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone B
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-B-Vacances_d__t_-2026-07-03@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260830
+SUMMARY:Vacances d'Été (Zone B)
+DESCRIPTION:Vacances scolaires - Enseignants - 58 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone B
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-C-Vacances_d__t_-2026-07-03@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260830
+SUMMARY:Vacances d'Été (Zone C)
+DESCRIPTION:Vacances scolaires - Enseignants - 58 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone C
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-Corse-D_but_des_Vacances_d__t_-2026-07-03@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260703
+SUMMARY:Début des Vacances d'Été (Zone Corse)
+DESCRIPTION:Vacances scolaires - - - 0 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone Corse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-2026-C-Vacances_d__t_-2026-07-03@vacances-scolaires-france
+DTSTAMP:20260518T055500Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260831
+SUMMARY:Vacances d'Été (Zone C)
+DESCRIPTION:Vacances scolaires - Élèves - 59 jours. Source : data.gouv.fr. Plus d info : https://iniprof.fr/vacances-scolaires
+CATEGORIES:Vacances scolaires,Zone C
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,169 @@
+{
+  "annee_scolaire": "2026-2027",
+  "source": "https://www.data.gouv.fr/fr/datasets/le-calendrier-scolaire/",
+  "derniere_maj": "2026-05-18T05:55:02.689Z",
+  "periodes": [
+    {
+      "libelle": "Vacances de la Toussaint",
+      "zone": "A",
+      "date_debut": "2026-10-16",
+      "date_fin": "2026-10-31",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Vacances de la Toussaint",
+      "zone": "B",
+      "date_debut": "2026-10-16",
+      "date_fin": "2026-10-31",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Vacances de la Toussaint",
+      "zone": "C",
+      "date_debut": "2026-10-16",
+      "date_fin": "2026-10-31",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Vacances de Noël",
+      "zone": "A",
+      "date_debut": "2026-12-18",
+      "date_fin": "2027-01-02",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Vacances de Noël",
+      "zone": "B",
+      "date_debut": "2026-12-18",
+      "date_fin": "2027-01-02",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Vacances de Noël",
+      "zone": "C",
+      "date_debut": "2026-12-18",
+      "date_fin": "2027-01-02",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Vacances d'Hiver",
+      "zone": "C",
+      "date_debut": "2027-02-05",
+      "date_fin": "2027-02-20",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Vacances d'Hiver",
+      "zone": "A",
+      "date_debut": "2027-02-12",
+      "date_fin": "2027-02-27",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Vacances d'Hiver",
+      "zone": "B",
+      "date_debut": "2027-02-19",
+      "date_fin": "2027-03-06",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Vacances de Printemps",
+      "zone": "C",
+      "date_debut": "2027-04-02",
+      "date_fin": "2027-04-17",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Vacances de Printemps",
+      "zone": "A",
+      "date_debut": "2027-04-09",
+      "date_fin": "2027-04-24",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Vacances de Printemps",
+      "zone": "B",
+      "date_debut": "2027-04-16",
+      "date_fin": "2027-05-01",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Pont de l'Ascension",
+      "zone": "A",
+      "date_debut": "2027-05-06",
+      "date_fin": "2027-05-05",
+      "duree_jours": 0,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Pont de l'Ascension",
+      "zone": "B",
+      "date_debut": "2027-05-06",
+      "date_fin": "2027-05-05",
+      "duree_jours": 0,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Pont de l'Ascension",
+      "zone": "C",
+      "date_debut": "2027-05-06",
+      "date_fin": "2027-05-05",
+      "duree_jours": 0,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Début des Vacances d'Été",
+      "zone": "A",
+      "date_debut": "2027-07-02",
+      "date_fin": "2027-07-01",
+      "duree_jours": 0,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Début des Vacances d'Été",
+      "zone": "B",
+      "date_debut": "2027-07-02",
+      "date_fin": "2027-07-01",
+      "duree_jours": 0,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    },
+    {
+      "libelle": "Début des Vacances d'Été",
+      "zone": "C",
+      "date_debut": "2027-07-02",
+      "date_fin": "2027-07-01",
+      "duree_jours": 0,
+      "population": "-",
+      "annee_scolaire": "2026-2027"
+    }
+  ]
+}

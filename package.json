@@ -1,0 +1,46 @@
+{
+  "name": "vacances-scolaires-france",
+  "version": "1.0.0",
+  "description": "Wrapper open source de l'API officielle data.gouv.fr pour les vacances scolaires France (métropole + Outre-mer). Exports JSON, CSV, iCal.",
+  "type": "module",
+  "main": "src/fetch.js",
+  "bin": {
+    "vacances-scolaires-france": "src/fetch.js"
+  },
+  "scripts": {
+    "fetch": "node src/fetch.js",
+    "fetch:year": "node src/fetch.js --year 2025-2026 --output examples/output-2025-2026.json",
+    "fetch:ical": "node src/fetch.js --year 2025-2026 --format ical --output examples/output-2025-2026.ics",
+    "fetch:csv": "node src/fetch.js --year 2025-2026 --format csv --output examples/output-2025-2026.csv"
+  },
+  "keywords": [
+    "vacances-scolaires",
+    "calendrier-scolaire",
+    "france",
+    "education",
+    "ecole-primaire",
+    "data-gouv",
+    "ical",
+    "open-data",
+    "etalab",
+    "outre-mer"
+  ],
+  "homepage": "https://iniprof.fr/vacances-scolaires",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/inima13/vacances-scolaires-france.git"
+  },
+  "bugs": {
+    "url": "https://github.com/inima13/vacances-scolaires-france/issues"
+  },
+  "author": "MBS Média Z (https://iniprof.fr)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
+}

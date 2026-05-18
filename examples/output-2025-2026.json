@@ -1,0 +1,250 @@
+{
+  "annee_scolaire": "2025-2026",
+  "source": "https://www.data.gouv.fr/fr/datasets/le-calendrier-scolaire/",
+  "derniere_maj": "2026-05-18T05:54:56.303Z",
+  "periodes": [
+    {
+      "libelle": "Vacances de la Toussaint",
+      "zone": "A",
+      "date_debut": "2025-10-17",
+      "date_fin": "2025-11-01",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances de la Toussaint",
+      "zone": "B",
+      "date_debut": "2025-10-17",
+      "date_fin": "2025-11-01",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances de la Toussaint",
+      "zone": "C",
+      "date_debut": "2025-10-17",
+      "date_fin": "2025-11-01",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances de la Toussaint",
+      "zone": "Corse",
+      "date_debut": "2025-10-17",
+      "date_fin": "2025-11-01",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances de Noël",
+      "zone": "A",
+      "date_debut": "2025-12-19",
+      "date_fin": "2026-01-03",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances de Noël",
+      "zone": "B",
+      "date_debut": "2025-12-19",
+      "date_fin": "2026-01-03",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances de Noël",
+      "zone": "C",
+      "date_debut": "2025-12-19",
+      "date_fin": "2026-01-03",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances de Noël",
+      "zone": "Corse",
+      "date_debut": "2025-12-19",
+      "date_fin": "2026-01-03",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances d'Hiver",
+      "zone": "A",
+      "date_debut": "2026-02-06",
+      "date_fin": "2026-02-21",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances d'Hiver",
+      "zone": "B",
+      "date_debut": "2026-02-13",
+      "date_fin": "2026-02-28",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances d'Hiver",
+      "zone": "Corse",
+      "date_debut": "2026-02-13",
+      "date_fin": "2026-02-28",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances d'Hiver",
+      "zone": "C",
+      "date_debut": "2026-02-20",
+      "date_fin": "2026-03-07",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances de Printemps",
+      "zone": "A",
+      "date_debut": "2026-04-03",
+      "date_fin": "2026-04-18",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances de Printemps",
+      "zone": "B",
+      "date_debut": "2026-04-10",
+      "date_fin": "2026-04-25",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances de Printemps",
+      "zone": "Corse",
+      "date_debut": "2026-04-10",
+      "date_fin": "2026-04-25",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances de Printemps",
+      "zone": "C",
+      "date_debut": "2026-04-17",
+      "date_fin": "2026-05-02",
+      "duree_jours": 16,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Pont de l'Ascension",
+      "zone": "B",
+      "date_debut": "2026-05-13",
+      "date_fin": "2026-05-16",
+      "duree_jours": 4,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Pont de l'Ascension",
+      "zone": "C",
+      "date_debut": "2026-05-13",
+      "date_fin": "2026-05-16",
+      "duree_jours": 4,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Pont de l'Ascension",
+      "zone": "A",
+      "date_debut": "2026-05-13",
+      "date_fin": "2026-05-16",
+      "duree_jours": 4,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Pont de l'Ascension",
+      "zone": "Corse",
+      "date_debut": "2026-05-14",
+      "date_fin": "2026-05-13",
+      "duree_jours": 0,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances d'Été",
+      "zone": "A",
+      "date_debut": "2026-07-03",
+      "date_fin": "2026-08-30",
+      "duree_jours": 59,
+      "population": "Élèves",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances d'Été",
+      "zone": "A",
+      "date_debut": "2026-07-03",
+      "date_fin": "2026-08-29",
+      "duree_jours": 58,
+      "population": "Enseignants",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances d'Été",
+      "zone": "B",
+      "date_debut": "2026-07-03",
+      "date_fin": "2026-08-30",
+      "duree_jours": 59,
+      "population": "Élèves",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances d'Été",
+      "zone": "B",
+      "date_debut": "2026-07-03",
+      "date_fin": "2026-08-29",
+      "duree_jours": 58,
+      "population": "Enseignants",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances d'Été",
+      "zone": "C",
+      "date_debut": "2026-07-03",
+      "date_fin": "2026-08-29",
+      "duree_jours": 58,
+      "population": "Enseignants",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Début des Vacances d'Été",
+      "zone": "Corse",
+      "date_debut": "2026-07-03",
+      "date_fin": "2026-07-02",
+      "duree_jours": 0,
+      "population": "-",
+      "annee_scolaire": "2025-2026"
+    },
+    {
+      "libelle": "Vacances d'Été",
+      "zone": "C",
+      "date_debut": "2026-07-03",
+      "date_fin": "2026-08-30",
+      "duree_jours": 59,
+      "population": "Élèves",
+      "annee_scolaire": "2025-2026"
+    }
+  ]
+}

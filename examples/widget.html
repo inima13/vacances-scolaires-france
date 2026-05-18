@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prochaines vacances scolaires — widget exemple</title>
+  <meta name="description" content="Widget HTML simple affichant les prochaines vacances scolaires françaises, basé sur les données data.gouv.fr." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #fef7f1;
+      color: #2a1d14;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+    .lede { color: #6b4d36; margin-bottom: 2rem; }
+    .widget {
+      background: white;
+      border: 1px solid #e9d8c4;
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .widget h2 { font-size: 1.1rem; margin-bottom: 1rem; color: #c44d2e; }
+    .periode {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid #f5e8d6;
+    }
+    .periode:last-child { border-bottom: none; }
+    .periode-libelle { font-weight: 500; }
+    .periode-zone { font-size: 0.85rem; color: #8b6e54; }
+    .periode-dates { color: #6b4d36; font-size: 0.9rem; }
+    .periode-duree { font-size: 0.8rem; color: #c44d2e; }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid #e9d8c4;
+      font-size: 0.85rem;
+      color: #8b6e54;
+      text-align: center;
+    }
+    footer a { color: #c44d2e; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    .empty {
+      color: #8b6e54;
+      font-style: italic;
+      padding: 1rem 0;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Prochaines vacances scolaires</h1>
+    <p class="lede">Widget exemple consommant le JSON produit par <code>vacances-scolaires-france</code>.</p>
+
+    <div class="widget">
+      <h2>À venir cette année scolaire</h2>
+      <div id="periodes-list">
+        <div class="empty">Chargement des données…</div>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        Données : <a href="https://www.data.gouv.fr/fr/datasets/le-calendrier-scolaire/" target="_blank" rel="noopener">Ministères de l'Éducation nationale, via data.gouv.fr</a>
+      </p>
+      <p>
+        Version interactive complète (zones, DOM-TOM, export iCal, calendrier imprimable) :
+        <a href="https://iniprof.fr/vacances-scolaires" target="_blank">iniprof.fr/vacances-scolaires</a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    // Chemin vers le JSON généré par : node src/fetch.js --year 2025-2026 --output examples/output-2025-2026.json
+    const JSON_URL = './output-2025-2026.json';
+    const ZONE_FILTER = 'A'; // Zone affichée par défaut
+
+    async function load() {
+      try {
+        const res = await fetch(JSON_URL);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        render(data);
+      } catch (err) {
+        document.getElementById('periodes-list').innerHTML =
+          '<div class="empty">Impossible de charger les données. Lance d\'abord : <code>npm run fetch:year</code></div>';
+        console.error(err);
+      }
+    }
+
+    function render(data) {
+      const today = new Date().toISOString().slice(0, 10);
+      const aVenir = data.periodes
+        .filter(p => p.zone === ZONE_FILTER && p.date_fin >= today)
+        .sort((a, b) => a.date_debut.localeCompare(b.date_debut))
+        .slice(0, 5);
+
+      const container = document.getElementById('periodes-list');
+
+      if (aVenir.length === 0) {
+        container.innerHTML = '<div class="empty">Aucune vacances à venir pour la Zone ' + ZONE_FILTER + '.</div>';
+        return;
+      }
+
+      container.innerHTML = aVenir.map(p => `
+        <div class="periode">
+          <div>
+            <div class="periode-libelle">${p.libelle}</div>
+            <div class="periode-zone">Zone ${p.zone}</div>
+          </div>
+          <div style="text-align:right">
+            <div class="periode-dates">${formatDate(p.date_debut)} → ${formatDate(p.date_fin)}</div>
+            <div class="periode-duree">${p.duree_jours} jours</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function formatDate(iso) {
+      const [y, m, d] = iso.split('-');
+      const mois = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
+      return `${parseInt(d, 10)} ${mois[parseInt(m, 10) - 1]} ${y}`;
+    }
+
+    load();
+  </script>
+</body>
+</html>
